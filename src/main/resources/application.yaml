@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+storage:
+  root-path: /tmp/file-storage
+  max-file-size: 1073741824
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 1GB
+      max-request-size: 1GB
+
+logging:
+  level:
+    com.storage: DEBUG

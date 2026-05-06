@@ -51,7 +51,7 @@
     </dependencies>
 
     <build>
-        <finalName>accounts</finalName>
+        <finalName>filestorage</finalName>
         <plugins>
             <plugin>
                 <groupId>org.springframework.boot</groupId>
